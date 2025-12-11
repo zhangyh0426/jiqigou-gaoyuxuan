@@ -1,0 +1,42 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: rviz_common/VisualizationManager
+  Name: root
+  Fixed Frame: map
+  Global Options:
+    Background Color: 48; 48; 48
+    Frame Rate: 30
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Alpha: 0.5
+      Plane Cell Count: 10
+      Cell Size: 0.1
+    - Class: rviz_default_plugins/TF
+      Name: TF
+    - Class: rviz_default_plugins/RobotModel
+      Name: RobotModel
+      Description Source: /robot_description
+      Visual Enabled: true
+      Collision Enabled: false
+      TF Prefix: ""
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+Views:
+  Current:
+    Class: rviz_default_plugins/Orbit
+    Name: Current View
+    Distance: 2.0
+    Focal Point:
+      X: 0
+      Y: 0
+      Z: 0
+Window Geometry:
+  Width: 1280
+  Height: 800

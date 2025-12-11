@@ -1,0 +1,25 @@
+# Ignore ROS2 workspace build, log, and install directories
+ros2_ws/build/
+ros2_ws/log/
+ros2_ws/install/
+
+*.DS_Store
+*.pem
+*.pyc
+
+untracked_bags
+
+*.wav
+ai/llm-ui/live-audio/
+ai/llm-ui/live-audio-original/
+bags/
+ros2_ws/src/pupper_v3_description/description/meshes/
+ros2_ws/src/pupper_v3_description/description/pupper_v3.blend
+ros2_ws/src/neural_controller/modules/RTNeural/models/
+ros2_ws/src/hailo/config/*.hef
+infra/pupper_image_builder/resources/*.deb
+menagerie_tmp/
+ros2_ws/src/pupperv3_mujoco_sim/third_party/
+ros2_ws/src/neural_controller/modules/RTNeural/examples/
+ros2_ws/src/control_board_hardware_interface/.vscode/
+ros2_ws/src/study_dog_description/meshes/

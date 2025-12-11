@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="pkg_jiqigou_ceshi_four_exo">
+  <link
+    name="pigu_link">
+    <inertial>
+      <origin
+        xyz="-4.24552540623235E-08 1.73061376340655E-09 3.92594672726093E-08"
+        rpy="0 0 0" />
+      <mass
+        value="2.39949652514871" />
+      <inertia
+        ixx="0.00618586155966734"
+        ixy="3.4375913122759E-08"
+        ixz="4.09900700541387E-05"
+        iyy="0.00739846674550339"
+        iyz="3.22769342642823E-09"
+        izz="0.00674236174718877" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://jiqigou_ceshi_four_exo/description/meshes/pigu_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.137254901960784 0.294117647058824 0.749019607843137 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://jiqigou_ceshi_four_exo/description/meshes/pigu_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="left_datuigen_link">
+    <inertial>
+      <origin
+        xyz="0.00304184910196423 0.0145851367079261 0.0126629698182392"
+        rpy="0 0 0" />
+      <mass
+        value="0.0479415326659239" />
+      <inertia
+        ixx="1.64923881880307E-05"
+        ixy="-7.84144118394981E-08"
+        ixz="2.50839721595969E-06"
+        iyy="3.82555520381284E-05"
+        iyz="-1.47231459169054E-07"
+        izz="2.89724564778427E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://jiqigou_ceshi_four_exo/description/meshes/left_datuigen_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.298039215686275 0.298039215686275 0.298039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://jiqigou_ceshi_four_exo/description/meshes/left_datuigen_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_kuan_one"
+    type="revolute">
+    <origin
+      xyz="-0.0021875 0.068999 0.0012947"
+      rpy="0 0 0" />
+    <parent
+      link="pigu_link" />
+    <child
+      link="left_datuigen_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="100"
+      velocity="10" />
+    <dynamics
+      damping="0.1"
+      friction="1" />
+    <safety_controller
+      soft_upper_limit="3.14"
+      soft_lower_limit="-3.14"
+      k_position="1"
+      k_velocity="1" />
+  </joint>
+  <link
+    name="left_datui_link">
+    <inertial>
+      <origin
+        xyz="-0.00235902610522945 0.00835178988961896 -0.0358283670843184"
+        rpy="0 0 0" />
+      <mass
+        value="0.176354729796228" />
+      <inertia
+        ixx="0.000124246657986568"
+        ixy="1.84832349932746E-07"
+        ixz="4.34217511910673E-07"
+        iyy="0.000121655797854475"
+        iyz="1.07715979509187E-05"
+        izz="5.90169490172137E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://jiqigou_ceshi_four_exo/description/meshes/left_datui_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.658823529411765 0.619607843137255 0.56078431372549 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://jiqigou_ceshi_four_exo/description/meshes/left_datui_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_kuan_two"
+    type="revolute">
+    <origin
+      xyz="-0.00090325 0.0175 1.0538E-05"
+      rpy="0 0 0" />
+    <parent
+      link="left_datuigen_link" />
+    <child
+      link="left_datui_link" />
+    <axis
+      xyz="0.99993 0 -0.011666" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="100"
+      velocity="10" />
+    <dynamics
+      damping="0.1"
+      friction="1" />
+    <safety_controller
+      soft_upper_limit="3.14"
+      soft_lower_limit="-3.14"
+      k_position="1"
+      k_velocity="1" />
+  </joint>
+  <link
+    name="left_xiaotui_link">
+    <inertial>
+      <origin
+        xyz="-0.0305057109015117 0.000317838821649014 -0.045213377563953"
+        rpy="0 0 0" />
+      <mass
+        value="0.331486578525847" />
+      <inertia
+        ixx="0.000211911980590622"
+        ixy="6.39512874557174E-08"
+        ixz="-7.59078615213004E-05"
+        iyy="0.000280778195363896"
+        iyz="-6.04891793677425E-09"
+        izz="0.000249822126189037" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://jiqigou_ceshi_four_exo/description/meshes/left_xiaotui_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.631372549019608 0.658823529411765 0.67843137254902 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://jiqigou_ceshi_four_exo/description/meshes/left_xiaotui_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_xi"
+    type="revolute">
+    <origin
+      xyz="-0.00038077 0.01009 -0.09788"
+      rpy="0 0 0" />
+    <parent
+      link="left_datui_link" />
+    <child
+      link="left_xiaotui_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="100"
+      velocity="10" />
+    <dynamics
+      damping="0.1"
+      friction="1" />
+    <safety_controller
+      soft_upper_limit="3.14"
+      soft_lower_limit="-3.14"
+      k_position="1"
+      k_velocity="1" />
+  </joint>
+  <link
+    name="right_datuigen_link">
+    <inertial>
+      <origin
+        xyz="-0.00154661077924517 -0.0145851366874788 0.0129310343405488"
+        rpy="0 0 0" />
+      <mass
+        value="0.047941531368452" />
+      <inertia
+        ixx="1.60814042937092E-05"
+        ixy="-6.07357096998598E-08"
+        ixz="-9.97012529998276E-07"
+        iyy="3.8255552743875E-05"
+        iyz="1.55360693846424E-07"
+        izz="2.93834407945919E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://jiqigou_ceshi_four_exo/description/meshes/right_datuigen_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.298039215686275 0.298039215686275 0.298039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://jiqigou_ceshi_four_exo/description/meshes/right_datuigen_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_kuan_one"
+    type="revolute">
+    <origin
+      xyz="-0.0021875 -0.069001 0.0012947"
+      rpy="0 0 0" />
+    <parent
+      link="pigu_link" />
+    <child
+      link="right_datuigen_link" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="100"
+      velocity="10" />
+    <dynamics
+      damping="0.1"
+      friction="1" />
+    <safety_controller
+      soft_upper_limit="3.14"
+      soft_lower_limit="-3.14"
+      k_position="1"
+      k_velocity="1" />
+  </joint>
+  <link
+    name="right_datui_link">
+    <inertial>
+      <origin
+        xyz="-0.00590510268869879 -0.00834980505107162 -0.0374233181878748"
+        rpy="0 0 0" />
+      <mass
+        value="0.17640907699776" />
+      <inertia
+        ixx="0.000123890882257355"
+        ixy="-1.17930644083812E-06"
+        ixz="-5.58911667755378E-06"
+        iyy="0.000121825776860718"
+        iyz="-1.07271177528347E-05"
+        izz="5.95463586733296E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://jiqigou_ceshi_four_exo/description/meshes/right_datui_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.658823529411765 0.619607843137255 0.56078431372549 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://jiqigou_ceshi_four_exo/description/meshes/right_datui_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_kuan_two"
+    type="revolute">
+    <origin
+      xyz="0.0036098 -0.0175 -0.00038059"
+      rpy="0 0 0" />
+    <parent
+      link="right_datuigen_link" />
+    <child
+      link="right_datui_link" />
+    <axis
+      xyz="0.99449 0 -0.10485" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="100"
+      velocity="10" />
+    <dynamics
+      damping="0.1"
+      friction="1" />
+    <safety_controller
+      soft_upper_limit="3.14"
+      soft_lower_limit="-3.14"
+      k_position="1"
+      k_velocity="1" />
+  </joint>
+  <link
+    name="tight_xiaotui_link">
+    <inertial>
+      <origin
+        xyz="-0.027424722566177 1.749849628295E-05 -0.0394915036345448"
+        rpy="0 0 0" />
+      <mass
+        value="0.356011413937596" />
+      <inertia
+        ixx="0.000378971458800191"
+        ixy="-2.06649203344319E-06"
+        ixz="-0.000124439980271452"
+        iyy="0.000446889057942334"
+        iyz="5.01036057010864E-07"
+        izz="0.000322950692840476" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://jiqigou_ceshi_four_exo/description/meshes/tight_xiaotui_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://jiqigou_ceshi_four_exo/description/meshes/tight_xiaotui_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_xi"
+    type="revolute">
+    <origin
+      xyz="-0.0097152 -0.01009 -0.099407"
+      rpy="0 0 0" />
+    <parent
+      link="right_datui_link" />
+    <child
+      link="tight_xiaotui_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="100"
+      velocity="10" />
+    <dynamics
+      damping="0.1"
+      friction="1" />
+    <safety_controller
+      soft_upper_limit="3.14"
+      soft_lower_limit="-3.14"
+      k_position="1"
+      k_velocity="1" />
+  </joint>
+</robot>

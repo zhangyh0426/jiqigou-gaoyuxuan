@@ -1,0 +1,19 @@
+# 基本配置
+
+# 常用别名
+alias ll='ls -la'
+
+# ROS2环境配置
+export ROS_DISTRO=jazzy
+export ROS_VERSION=2
+export RCUTILS_COLORIZED_OUTPUT=1
+
+# 加载ROS2设置
+if [ -f /opt/ros/jazzy/setup.bash ]; then
+    source /opt/ros/jazzy/setup.bash
+fi
+
+# 加载工作空间设置
+if [ -f /mnt/c/Users/simonz/Desktop/jiqi/pupperv3-monorepo-main/ros2_ws/install/setup.bash ]; then
+    source /mnt/c/Users/simonz/Desktop/jiqi/pupperv3-monorepo-main/ros2_ws/install/setup.bash
+fi

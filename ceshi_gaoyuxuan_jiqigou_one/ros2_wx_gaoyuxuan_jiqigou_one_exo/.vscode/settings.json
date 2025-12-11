@@ -1,0 +1,8 @@
+// settings.json
+{
+  // other settings
+  "urdf-visualizer.packages": {
+    "gaoyuxun_jiqigou_one_exo": "src/gaoyuxun_jiqigou_one_exo"
+  },
+  // other settings
+}

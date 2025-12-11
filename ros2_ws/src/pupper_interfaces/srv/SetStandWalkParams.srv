@@ -1,0 +1,11 @@
+float64 kp
+float64 kd
+float64 gait_frequency
+float64 gait_amplitude
+float64 lift_ratio
+float64 transition_rate
+float64 ramp_time
+float64 abduction_offset_scale
+---
+bool success
+string message

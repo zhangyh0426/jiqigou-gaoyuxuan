@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="gongnengbao_jiqigou_exo">
+  <link
+    name="Studying robot dog testing">
+    <inertial>
+      <origin
+        xyz="-0.0160605383447269 -0.184536518798381 0.0153293030538223"
+        rpy="0 0 0" />
+      <mass
+        value="2.3994965251487" />
+      <inertia
+        ixx="0.00739846674550339"
+        ixy="-3.43759131227078E-08"
+        ixz="3.22769342669976E-09"
+        iyy="0.00618586155966734"
+        iyz="-4.09900700541382E-05"
+        izz="0.00674236174718877" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gongnengbao_jiqigou_exo/meshes/Studying robot dog testing.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.137254901960784 0.294117647058824 0.749019607843137 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gongnengbao_jiqigou_exo/meshes/Studying robot dog testing.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="zuohou_datui_lianjie1">
+    <inertial>
+      <origin
+        xyz="1.67451733035229E-09 -8.52793970856913E-09 1.54799173479603E-09"
+        rpy="0 0 0" />
+      <mass
+        value="0.0479415334950305" />
+      <inertia
+        ixx="3.82555527957449E-05"
+        ixy="-9.25993237451087E-08"
+        ixz="-1.38748221867389E-07"
+        iyy="2.40868703404196E-05"
+        iyz="6.58752732976826E-06"
+        izz="2.13779769918528E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gongnengbao_jiqigou_exo/meshes/zuohou_datui_lianjie1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.298039215686275 0.298039215686275 0.298039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gongnengbao_jiqigou_exo/meshes/zuohou_datui_lianjie1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="zuohou_kuanguanjie_henghzuan"
+    type="revolute">
+    <origin
+      xyz="0.067524 -0.19102 0.02634"
+      rpy="1.5708 0 0" />
+    <parent
+      link="Studying robot dog testing" />
+    <child
+      link="zuohou_datui_lianjie1" />
+    <axis
+      xyz="0 -0.48343 0.87538" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="100"
+      velocity="10" />
+    <dynamics
+      damping="0.1"
+      friction="1" />
+    <safety_controller
+      soft_upper_limit="3.14"
+      soft_lower_limit="-3.14"
+      k_position="1"
+      k_velocity="1" />
+  </joint>
+  <link
+    name="zuohou_datui_lianjie2">
+    <inertial>
+      <origin
+        xyz="2.40812869645168E-10 -5.27166364380771E-10 1.79825734858419E-09"
+        rpy="0 0 0" />
+      <mass
+        value="0.158558014590499" />
+      <inertia
+        ixx="0.000114708346681964"
+        ixy="9.40193579278824E-06"
+        ixz="5.25974917948858E-06"
+        iyy="7.18490491718243E-05"
+        iyz="-2.59816844163575E-05"
+        izz="0.000103968027407435" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gongnengbao_jiqigou_exo/meshes/zuohou_datui_lianjie2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.658823529411765 0.619607843137255 0.56078431372549 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gongnengbao_jiqigou_exo/meshes/zuohou_datui_lianjie2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="zuohou_kuanguanjie_shuzhuan"
+    type="revolute">
+    <origin
+      xyz="0.011072 -0.03628 -0.025878"
+      rpy="0 0 0" />
+    <parent
+      link="zuohou_datui_lianjie1" />
+    <child
+      link="zuohou_datui_lianjie2" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="100"
+      velocity="10" />
+    <dynamics
+      damping="0.1"
+      friction="1" />
+    <safety_controller
+      soft_upper_limit="3.14"
+      soft_lower_limit="-3.14"
+      k_position="1"
+      k_velocity="1" />
+  </joint>
+  <link
+    name="zuohou_jiao_lianjie">
+    <inertial>
+      <origin
+        xyz="-1.10060851127303E-08 -5.56603198947903E-08 -2.84422696228415E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.279154118116002" />
+      <inertia
+        ixx="0.000270838116960544"
+        ixy="-1.23519440884935E-08"
+        ixz="6.05188171981881E-10"
+        iyy="0.000231327339065981"
+        iyz="-7.57865416993422E-05"
+        izz="0.000199010766646229" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gongnengbao_jiqigou_exo/meshes/zuohou_jiao_lianjie.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.631372549019608 0.658823529411765 0.67843137254902 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gongnengbao_jiqigou_exo/meshes/zuohou_jiao_lianjie.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="zuohou_xiguanjie"
+    type="revolute">
+    <origin
+      xyz="0.0024346 -0.098509 -0.060538"
+      rpy="0 0 0" />
+    <parent
+      link="zuohou_datui_lianjie2" />
+    <child
+      link="zuohou_jiao_lianjie" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="100"
+      velocity="10" />
+    <dynamics
+      damping="0.1"
+      friction="1" />
+    <safety_controller
+      soft_upper_limit="3.14"
+      soft_lower_limit="-3.14"
+      k_position="1"
+      k_velocity="1" />
+  </joint>
+  <link
+    name="youhou_datui_lianjie1">
+    <inertial>
+      <origin
+        xyz="-1.40258776815116E-11 4.66102392793211E-10 3.75520500806026E-09"
+        rpy="0 0 0" />
+      <mass
+        value="0.047941531368452" />
+      <inertia
+        ixx="3.8255552743875E-05"
+        ixy="1.55360693846426E-07"
+        ixz="-6.07357096998586E-08"
+        iyy="2.93834407945919E-05"
+        iyz="-9.97012529998279E-07"
+        izz="1.60814042937092E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gongnengbao_jiqigou_exo/meshes/youhou_datui_lianjie1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.298039215686275 0.298039215686275 0.298039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gongnengbao_jiqigou_exo/meshes/youhou_datui_lianjie1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="youhou_kuanguanjie_hengzhaun"
+    type="revolute">
+    <origin
+      xyz="-0.099646 -0.1808 0.029555"
+      rpy="1.5708 0 0" />
+    <parent
+      link="Studying robot dog testing" />
+    <child
+      link="youhou_datui_lianjie1" />
+    <axis
+      xyz="0 -0.10485 0.99449" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="100"
+      velocity="10" />
+    <dynamics
+      damping="0.1"
+      friction="1" />
+    <safety_controller
+      soft_upper_limit="3.14"
+      soft_lower_limit="-3.14"
+      k_position="1"
+      k_velocity="1" />
+  </joint>
+  <link
+    name="youhou_datui_lianjie2">
+    <inertial>
+      <origin
+        xyz="-7.89293436165295E-10 2.59753566572707E-09 4.16313486462094E-09"
+        rpy="0 0 0" />
+      <mass
+        value="0.158612329624655" />
+      <inertia
+        ixx="0.000114878324053936"
+        ixy="-1.07271180557518E-05"
+        ixz="-1.17930630808068E-06"
+        iyy="5.81308803675968E-05"
+        iyz="-6.5699325460146E-06"
+        izz="0.000117859790365645" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gongnengbao_jiqigou_exo/meshes/youhou_datui_lianjie2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.658823529411765 0.619607843137255 0.56078431372549 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gongnengbao_jiqigou_exo/meshes/youhou_datui_lianjie2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="youhou_kuanguanjie_shuzhaun"
+    type="revolute">
+    <origin
+      xyz="-0.011069 -0.046542 0.00031937"
+      rpy="0 0 0" />
+    <parent
+      link="youhou_datui_lianjie1" />
+    <child
+      link="youhou_datui_lianjie2" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="100"
+      velocity="10" />
+    <dynamics
+      damping="0.1"
+      friction="1" />
+    <safety_controller
+      soft_upper_limit="3.14"
+      soft_lower_limit="-3.14"
+      k_position="1"
+      k_velocity="1" />
+  </joint>
+  <link
+    name="youhou_jiao">
+    <inertial>
+      <origin
+        xyz="0.093851151817792 0.133219266775288 0.175033689197007"
+        rpy="0 0 0" />
+      <mass
+        value="9.01854843108993" />
+      <inertia
+        ixx="0.203690881296314"
+        ixy="-0.000670518683096319"
+        ixz="0.00144661257617784"
+        iyy="0.183712390113435"
+        iyz="-0.026468305881912"
+        izz="0.081497523191874" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gongnengbao_jiqigou_exo/meshes/youhou_jiao.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gongnengbao_jiqigou_exo/meshes/youhou_jiao.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="youhou_xiguanjie"
+    type="revolute">
+    <origin
+      xyz="-0.0020674 -0.11105 -0.03578"
+      rpy="0 0 0" />
+    <parent
+      link="youhou_datui_lianjie2" />
+    <child
+      link="youhou_jiao" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="100"
+      velocity="10" />
+    <dynamics
+      damping="0.1"
+      friction="1" />
+    <safety_controller
+      soft_upper_limit="3.14"
+      soft_lower_limit="-3.14"
+      k_position="1"
+      k_velocity="1" />
+  </joint>
+</robot>

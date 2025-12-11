@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<robot name="atlas_placeholder">
+  <link name="base_link" />
+</robot>
+
